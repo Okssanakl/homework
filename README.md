@@ -5,10 +5,10 @@
 1. Высокая точность поиска
 2. Высокая скорость поиска
 3. Низкая цена
-![имперский ло](https://github.com/netology-code/git-2-homeworks/blob/main/remote/README.md#%D1%81%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82%D0%BE%D0%B2)
+#[имперский ло](https://github.com/netology-code/git-2-homeworks/blob/main/remote/README.md#%D1%81%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82%D0%BE%D0%B2)
 Мы на столько крутых, что уже успели поработать с соблюдением условий:
 1. ООО «Рога и копыта»
 2. Издательство «Читый лист»
 3. Космопорт «Черезтерновый Кзвёздный»
 4. Дизайн-студия имени Слишком известного персонажа
-Нас можно найти на ![google.com](https://google.com/).
+Нас можно найти на [google.com](https://google.com/).
